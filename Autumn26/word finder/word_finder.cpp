@@ -47,11 +47,11 @@ void find_words(
 
     for(int i = 0; i < size(solution_pool); i++) {
         bool foundFlag = false;
-        if(!solution_pool[i].second) {
-            continue;
-        }
+        // if(!solution_pool[i].second) {
+        //     continue;
+        // }
         for (int j = 0; j < col_len; j++) {
-            if (foundFlag) break;
+            // if (foundFlag) break;
             if (grid[j].find(solution_pool[i].first) != std::string::npos) {
                 foundFlag = true;
                 int loc = grid[j].find(solution_pool[i].first);
@@ -63,7 +63,7 @@ void find_words(
         }
         if(!foundFlag) {
             for (int j = 0; j < row_len; j++) {
-                if (foundFlag) break;
+                // if (foundFlag) break;
                 if (grid_transpose[j].find(solution_pool[i].first) != std::string::npos) {
                     foundFlag = true;
                     int loc = grid_transpose[j].find(solution_pool[i].first);
